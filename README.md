@@ -56,13 +56,6 @@ cmake .. -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH="E:/qt/5.14.2/mingw73_64"
 cmake --build . --config Release
 ```
 
-### 发布到没有安装 Qt 的电脑
-
-对生成的可执行文件运行 `windeployqt`，然后把整个输出目录一起拷走：
-
-```bash
-"E:/qt/5.14.2/mingw73_64/bin/windeployqt.exe" Release/MyDrawingBoard.exe
-```
 
 ## 下载可执行版
 
