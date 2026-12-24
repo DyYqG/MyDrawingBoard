@@ -1,0 +1,33 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>Images/BiPencilSquare.png</file>
+        <file>Images/Fa6SolidSlash.png</file>
+        <file>Images/FluentMdl2LineThickness.png</file>
+        <file>Images/hei.png</file>
+        <file>Images/IconParkCosmeticBrush.png</file>
+        <file>Images/JamRubber.png</file>
+        <file>Images/MaterialSymbolsLineCurve.png</file>
+        <file>Images/MaterialSymbolsRectangleOutline.png</file>
+        <file>Images/MaterialSymbolsSquare (1).png</file>
+        <file>Images/MaterialSymbolsSquare (2).png</file>
+        <file>Images/MaterialSymbolsSquare (3).png</file>
+        <file>Images/MaterialSymbolsSquare.png</file>
+        <file>Images/MdiEllipseOutline.png</file>
+        <file>Images/MdiEyedropper.png</file>
+        <file>Images/MdiFill.png</file>
+        <file>Images/MdiRotateRightVariant.png</file>
+        <file>Images/NotoMagnifyingGlassTiltedLeft.png</file>
+        <file>Images/OpenmojiPencil.png</file>
+        <file>Images/ProiconsRectangleWide.png</file>
+        <file>Images/StreamlineColorCopyPasteFlat.png</file>
+        <file>Images/StreamlineFlexColorExpandCropResizeFlat.png</file>
+        <file>Images/StreamlinePlumpColorCropSelectionFlat.png</file>
+        <file>Images/StreamlinePlumpColorCut.png</file>
+        <file>Images/StreamlineSharpColorSelectAllFlat.png</file>
+        <file>Images/TeenyiconsPaintbucketSolid.png</file>
+        <file>Images/IcTwotoneContentPaste.png</file>
+        <file>Images/MingcuteFontFill.png</file>
+        <file>Images/FluentLineHorizontal116Regular.png</file>
+        <file>images/MaterialSymbolsHexagonOutline.png</file>
+    </qresource>
+</RCC>

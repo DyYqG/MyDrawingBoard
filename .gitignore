@@ -1,0 +1,36 @@
+# Qt Creator 的本机配置（含本机路径和套件信息，每人不同，不上传）
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# CMake / 编译输出
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Qt 自动生成的文件
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+mocs_compilation.cpp
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
